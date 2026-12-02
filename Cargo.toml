@@ -1,0 +1,13 @@
+[package]
+name = "advent-of-code-2026"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+# Each day lives in src/bin/dayNN.rs and is auto-discovered by Cargo.
+# Shared helpers live in src/lib.rs.
+
+[dependencies]
+
+[profile.release]
+debug = true # keep symbols so profilers are useful

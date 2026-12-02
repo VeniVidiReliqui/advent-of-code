@@ -1,0 +1,16 @@
+# Rust / Cargo build output
+/target/
+
+# Puzzle inputs are personal to each account and AoC asks that they not be
+# shared publicly. Keep the directory, ignore the contents.
+/inputs/*
+!/inputs/.gitkeep
+
+# Local Claude Code overrides (shared project settings in .claude/ are tracked)
+.claude/settings.local.json
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
